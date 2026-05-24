@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    overflow: hidden;
+    height: 100vh;
+}
+
+/* SKY */
+
+.sky{
+    width: 100%;
+    height: 40vh;
+    background-image: linear-gradient(#7dd3fc,#dbeafe);
+    position: relative;
+    overflow: hidden;
+}
+
+/* SEA */
+
+.sea{
+    width: 100%;
+    height: 60vh;
+    background-image: linear-gradient(#0ea5e9,#082f49);
+    position: relative;
+    overflow: hidden;
+}
+
+/* PLANES */
+
+.plane{
+    width: 120px;
+    position: absolute;
+    top: 50px;
+    animation: fly 15s linear infinite;
+    transition: 0.5s;
+}
+
+.plane:hover{
+    transform: scale(1.2);
+}
+
+.plane1{
+    animation-delay: 0s;
+}
+
+.plane2{
+    top: 150px;
+    width: 90px;
+    animation-delay: 2s;
+}
+
+@keyframes fly{
+    from{
+        left: -200px;
+    }
+
+    to{
+        left: 110%;
+    }
+}
+/* FISH */
+
+.fish{
+    width: 100px;
+    position: absolute;
+    transition: 0.5s;
+}
+
+.fish:hover{
+    transform: scale(1.2) rotate(10deg);
+}
+
+.fish2:hover{
+    transform: scaleX(-1) scale(1.2) rotate(10deg);
+}
+
+.fish1{
+    top: 50px;
+    animation: swim 12s linear infinite;
+}
+
+.fish2{
+    top: 200px;
+    animation: swimReverse 14s linear infinite;
+}
+
+.fish3{
+    top: 350px;
+    animation: swim 18s linear infinite;
+}
+
+@keyframes swim{
+    from{
+        left: -150px;
+    }
+
+    to{
+        left: 110%;
+    }
+}
+
+@keyframes swimReverse{
+    from{
+        left: 110%;
+        transform: scaleX(-1);
+    }
+
+    to{
+        left: -150px;
+        transform: scaleX(-1);
+    }
+}
+/* BUBBLES */
+
+.bubble{
+    width: 20px;
+    height: 20px;
+    border: 2px solid white;
+    border-radius: 50%;
+    position: absolute;
+    bottom: -50px;
+    animation: bubbles 6s linear infinite;
+}
+
+.bubble1{
+    left: 20%;
+}
+
+.bubble2{
+    left: 50%;
+    width: 30px;
+    height: 30px;
+    animation-duration: 8s;
+}
+
+.bubble3{
+    left: 75%;
+    width: 15px;
+    height: 15px;
+    animation-duration: 5s;
+}
+
+@keyframes bubbles{
+    from{
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    to{
+        transform: translateY(-700px);
+        opacity: 0;
+    }
+}
